@@ -10,7 +10,7 @@ public class Main {
         RideBookingSystem system = new RideBookingSystem();
 
         // 1️⃣ Register user
-        system.register(1, "Rishi Thakur", "rsth2005@gmail.com", "1234");
+        system.register(1, "Om Mishra", "ommishra1820@gmail.com", "1234");
 
         // 2️⃣ Login user
         boolean loggedIn = system.login(1, "1234");
